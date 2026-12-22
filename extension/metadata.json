@@ -1,8 +1,0 @@
-{
-  "uuid": "pinlite@pinlite.local",
-  "name": "PinLite",
-  "description": "Pin a clipboard image above ordinary windows with F3.",
-  "shell-version": ["48"],
-  "settings-schema": "org.gnome.shell.extensions.pinlite",
-  "version": 1
-}
