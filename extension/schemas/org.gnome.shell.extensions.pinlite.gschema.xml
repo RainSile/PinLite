@@ -1,0 +1,12 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.pinlite" path="/org/gnome/shell/extensions/pinlite/">
+    <key name="pinlite-pin" type="as">
+      <default>['F3']</default>
+      <summary>Pin clipboard image</summary>
+    </key>
+    <key name="all-workspaces" type="b">
+      <default>true</default>
+      <summary>Show pins on all workspaces</summary>
+    </key>
+  </schema>
+</schemalist>
